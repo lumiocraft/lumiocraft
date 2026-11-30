@@ -21,6 +21,6 @@ Each one has a ready-to-run zip in its Releases page.
 
 ## Elsewhere
 
-[Payhip](https://payhip.com/lumiodigitalshop) · [Redbubble](https://www.redbubble.com/people/LumioDesignsCo/shop) · [Ko-fi](https://ko-fi.com/lumiostudio)
+[Payhip](https://payhip.com/lumiodigitalshop) · [Whop](https://whop.com/ahmad-d9e1) · [Ko-fi](https://ko-fi.com/lumiostudio) · [Redbubble](https://www.redbubble.com/people/LumioDesignsCo/shop) · [Threadless](https://lumiostudio.threadless.com) · [Zazzle](https://www.zazzle.com/store/lumiostudio/products) · [TeePublic](https://www.teepublic.com/user/lumiodesignsco)
 
 Ideas and bug reports are welcome in each repo's Issues.
