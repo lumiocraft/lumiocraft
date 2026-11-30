@@ -1,4 +1,4 @@
-# Hi, I'm Lumio ✨
+# Hi, I'm Lumio 
 
 Small, cute things for your desktop. Every toy is tiny, fast, low-RAM, original and open source (MIT). Windows 10 and 11, no installer, no network.
 
