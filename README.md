@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Lumio ✨
 
-<!--
-**botyoiu852/botyoiu852** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Small, cute things for your desktop. Every toy is tiny, fast, low-RAM, original and open source (MIT). Windows 10 and 11, no installer, no network.
 
-Here are some ideas to get you started:
+## Desktop toys
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Toy | What it does |
+| --- | --- |
+| [TapCat](https://github.com/botyoiu852/lumio-tapcat) | A cat that taps along while you type |
+| [BeatCat](https://github.com/botyoiu852/lumio-beatcat) | 1 to 5 cats that dance to your music |
+| [BeatPet](https://github.com/botyoiu852/lumio-beatpet) | Cat, bunny, panda, robot and ghost dance to your music |
+| [Bloom](https://github.com/botyoiu852/lumio-bloom) | A music garden, flower pots grow and dance |
+| [PawPal](https://github.com/botyoiu852/lumio-pawpal) | A pet that follows your cursor, pounces and naps |
+| [Squish](https://github.com/botyoiu852/lumio-squish) | A squishy blob you can drag, throw and boop |
+| [Perch](https://github.com/botyoiu852/lumio-perch) | A little bird that perches on your active window |
+| [Keyburst](https://github.com/botyoiu852/lumio-keyburst) | Hearts, stars and sparkles with every key press |
+| [Sparkle](https://github.com/botyoiu852/lumio-sparkle) | A cute mouse trail: fireflies, stardust, hearts |
+| [Ripple](https://github.com/botyoiu852/lumio-ripple) | Soft ripples and sparks wherever you click |
+
+Each one has a ready-to-run zip in its Releases page.
+
+## Elsewhere
+
+[Payhip](https://payhip.com/lumiodigitalshop) · [Redbubble](https://www.redbubble.com/people/LumioDesignsCo/shop) · [Ko-fi](https://ko-fi.com/lumiostudio)
+
+Ideas and bug reports are welcome in each repo's Issues.
