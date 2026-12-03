@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/lumiocraft/lumiocraft/main/profile-banner.svg" alt="Lumio" width="720">
+  <img src="https://raw.githubusercontent.com/lumiocraft/lumiocraft/main/profile-banner.svg" alt="Lumiocraft" width="720">
 </p>
 
 <h3 align="center">Small, careful software for Windows and the command line.</h3>
